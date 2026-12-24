@@ -89,6 +89,15 @@
 | 可行性與可靠性 | 在手機或車載端能否離線運算？通訊失效或模型誤判時如何處理？ |
 | 商業模式 | 車廠、車隊或政府由誰付費、誰維護、誰負責受理與派遣？ |
 
+## 期末報告查證註解（2026-12-24）
+
+以下補充不改動原始三級定義。請搭配[組員分工與講稿 Prompt](AI_CONTEXT.md) 閱讀。
+
+- **碰撞與轉動。** [Bosch SMA863](https://www.bosch-semiconductors.com/products/mems-sensors/safety-systems/sma863/) 是加速度計。角速度需要陀螺儀等相應訊號，尚未確認車端可以讀取時，請保留為待查項目。
+- **座位與人數。** [Tesla 維修公告 SB-23-20-002](https://service.tesla.com/docs/ServiceBulletins/External/SB/SB-23-20-002_Replace_Occupant_Classification_System_OCS_of_Front_Passenger_Seat_while_Servicing_Subcomponents_R7.pdf) 涉及 Model 3 與 Model Y 副駕座位的乘員分類系統，不能據此推論所有座位均採相同感測方式。以座位訊號和車內影像交叉確認人數是本組的構想。
+- **論文範圍。** [Lee 與 Chiu（2020）](https://doi.org/10.3390/s20020508) 討論智慧號誌系統及道路交通資訊。期中第 8 頁的設備細節須另查規格，尤其是 FPGA 配置。請勿將號誌研究成果當作車內人數或傷勢辨識的驗證。
+- **應用程式。** 車載介接、手機實機跑分、雲端 API 判斷與真實派遣各需獨立驗證。網頁可以執行模型，並不能證明上述項目全部完成。
+
 ## 五、期中資料來源選讀（第 15～16 頁）
 
 - [歐盟 112 eCall](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-assistance-vehicles-ecall/index_en.htm) 與 [Tesla Model 3 英國版手冊](https://www.tesla.com/ownersmanual/model3/en_gb/) 用於比較通報流程。
